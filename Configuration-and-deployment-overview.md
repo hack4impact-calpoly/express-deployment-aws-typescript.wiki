@@ -2,7 +2,7 @@
 
 Automate backend deployments with Github Actions by following these steps (and the steps on corresponding sub-pages).
 
-1. Configure the repo structure and Express app.
+1. [Configure the repo structure and Express app](https://github.com/hack4impact-calpoly/express-deployment-aws-typescript/wiki/Configuring-repo-structure).
 2. Collect AWS credentials.
 3. Set up the Github Action and repo secrets.
 
