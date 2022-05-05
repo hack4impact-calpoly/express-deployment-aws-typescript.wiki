@@ -1,5 +1,3 @@
-# Deployment overview and guides
-
 > ⚠️ Please consider [the stateless nature](https://www.pcmag.com/encyclopedia/term/stateless) of this deployment method! Stateful features (such as [express-session](https://www.npmjs.com/package/express-session)) will not work.
 
 Automate backend deployments with Github Actions by following these steps (and the steps on corresponding sub-pages).
