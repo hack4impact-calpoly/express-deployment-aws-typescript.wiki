@@ -23,7 +23,7 @@ jobs:
         aws-region: us-west-2
 
     - id: backend-deployment
-      uses: hack4impact-calpoly/express-deployment-aws-typescript@v0.10.0
+      uses: hack4impact-calpoly/express-deployment-aws-typescript@v1.0.0
       with:
         s3-bucket: 'project-name-api-build'
         stack-name: 'project-name-api-stack'
